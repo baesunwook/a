@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자기소개서</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 사이드바 네비게이션 -->
+        <aside class="sidebar">
+            <div class="logo">
+                <a href="#home">포트폴리오</a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link active" data-section="about">소개</a></li>
+                    <li><a href="#experience" class="nav-link" data-section="experience">경력</a></li>
+                    <li><a href="#projects" class="nav-link" data-section="projects">프로젝트</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">연락처</a></li>
+                </ul>
+            </nav>
+            <div class="social-links">
+                <a href="#" target="_blank" aria-label="GitHub">GitHub</a>
+                <a href="#" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" target="_blank" aria-label="Email">Email</a>
+            </div>
+        </aside>
+
+        <!-- 메인 컨텐츠 -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section id="home" class="section hero-section">
+                <div class="hero-wrapper">
+                    <div class="hero-content">
+                        <p class="greeting">안녕하세요, 제 이름은</p>
+                        <h1 class="name" id="typingName">홍길동</h1>
+                        <h2 class="subtitle" id="typingSubtitle">프론트엔드 개발자입니다.</h2>
+                        <p class="description" id="heroDescription">
+                            저는 사용자 경험을 중시하는 개발자로, 아름답고 직관적인 웹 애플리케이션을 만드는 것을 좋아합니다.
+                        </p>
+                        <a href="#contact" class="cta-button">연락하기</a>
+                    </div>
+                    <div class="hero-image">
+                        <div class="profile-image-wrapper">
+                            <img src="[바이브 코딩 04] 프로필 이미지/P.png" alt="프로필 사진" class="profile-image">
+                            <div class="profile-image-border"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <h2 class="section-title">
+                    <span class="section-number">01.</span>
+                    소개
+                </h2>
+                <div class="section-content">
+                    <div class="about-wrapper">
+                        <div class="about-text" id="aboutContent">
+                            <p>안녕하세요! 저는 웹 개발에 열정을 가진 개발자입니다.</p>
+                            <p>새로운 기술을 배우고 적용하는 것을 좋아하며, 사용자 중심의 디자인과 개발을 추구합니다.</p>
+                            <p>현재 다음과 같은 기술 스택을 사용하고 있습니다:</p>
+                            <ul class="tech-list" id="techList">
+                                <li>JavaScript (ES6+)</li>
+                                <li>React</li>
+                                <li>HTML & CSS</li>
+                            </ul>
+                        </div>
+                        <div class="about-image">
+                            <div class="profile-image-wrapper-small">
+                                <img src="[바이브 코딩 04] 프로필 이미지/P.png" alt="프로필 사진" class="profile-image-small">
+                                <div class="profile-image-border-small"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="section">
+                <h2 class="section-title">
+                    <span class="section-number">02.</span>
+                    경력
+                </h2>
+                <div class="section-content">
+                    <div class="experience-container" id="experienceContent">
+                        <div class="experience-item">
+                            <div class="experience-header">
+                                <h3 class="job-title">프론트엔드 개발자</h3>
+                                <span class="company">회사명</span>
+                                <span class="period">2020 - 현재</span>
+                            </div>
+                            <ul class="job-description">
+                                <li>웹 애플리케이션 개발 및 유지보수</li>
+                                <li>사용자 인터페이스 개선</li>
+                                <li>성능 최적화 작업</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section">
+                <h2 class="section-title">
+                    <span class="section-number">03.</span>
+                    프로젝트
+                </h2>
+                <div class="section-content">
+                    <div class="projects-grid" id="projectsContent">
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h3 class="project-title">프로젝트 제목</h3>
+                                <div class="project-links">
+                                    <a href="#" target="_blank" class="project-link">GitHub</a>
+                                    <a href="#" target="_blank" class="project-link">Live</a>
+                                </div>
+                            </div>
+                            <p class="project-description">프로젝트에 대한 설명이 여기에 표시됩니다.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <h2 class="section-title">
+                    <span class="section-number">04.</span>
+                    연락처
+                </h2>
+                <div class="section-content">
+                    <div class="contact-content" id="contactContent">
+                        <p class="contact-text">
+                            새로운 기회나 협업에 관심이 있으시다면, 언제든지 연락주세요!
+                        </p>
+                        <a href="mailto:example@email.com" class="contact-button">이메일 보내기</a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>Designed & Built by <span id="footerName">홍길동</span></p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
